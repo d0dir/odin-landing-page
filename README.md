@@ -1,1 +1,1 @@
- odin-landing-page
+landing page for css practice (flexbox & etc.)
